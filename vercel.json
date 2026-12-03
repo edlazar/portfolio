@@ -1,13 +1,64 @@
 {
   "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/whop-downloader",
+      "destination": "/projects/whop-downloader",
+      "permanent": true
+    }
+  ],
   "rewrites": [
+    {
+      "source": "/dashboard",
+      "destination": "https://felonytrades.vercel.app/dashboard"
+    },
+    {
+      "source": "/dashboard/:path*",
+      "destination": "https://felonytrades.vercel.app/dashboard/:path*"
+    },
+    {
+      "source": "/risklab",
+      "destination": "https://felonytrades.vercel.app/risklab"
+    },
+    {
+      "source": "/calculator",
+      "destination": "https://felonytrades.vercel.app/calculator"
+    },
+    {
+      "source": "/api/:path*",
+      "destination": "https://felonytrades.vercel.app/api/:path*"
+    },
+    {
+      "source": "/_next/:path*",
+      "destination": "https://felonytrades.vercel.app/_next/:path*"
+    },
+    {
+      "source": "/trade-model.js",
+      "destination": "https://felonytrades.vercel.app/trade-model.js"
+    },
+    {
+      "source": "/woded",
+      "destination": "https://woded.vercel.app/woded"
+    },
+    {
+      "source": "/woded/:path*",
+      "destination": "https://woded.vercel.app/woded/:path*"
+    },
     {
       "source": "/trading-strategy-research",
       "destination": "https://trading-strategy-research.vercel.app/"
     },
     {
+      "source": "/trading-strategy-research/:path*",
+      "destination": "https://trading-strategy-research.vercel.app/:path*"
+    },
+    {
       "source": "/youareweare",
       "destination": "https://youareweare-rhedey.vercel.app/"
+    },
+    {
+      "source": "/youareweare/:path*",
+      "destination": "https://youareweare-rhedey.vercel.app/:path*"
     }
   ]
 }
