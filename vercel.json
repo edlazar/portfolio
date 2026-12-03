@@ -4,6 +4,10 @@
     {
       "source": "/trading-strategy-research",
       "destination": "https://trading-strategy-research.vercel.app/"
+    },
+    {
+      "source": "/youareweare",
+      "destination": "https://youareweare-rhedey.vercel.app/"
     }
   ]
 }
